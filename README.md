@@ -1,7 +1,7 @@
 <!--타이틀 부분-->
 <div align="center">
 
-<img width="840" alt="Horizontal scanline portrait of Seoyoung Lee with her AI stack, featured projects, research, contact information, hobbies, and current interests" src="https://raw.githubusercontent.com/b1ueseoyoung/b1ueseoyoung/3ce46af5b9d912b7bab4174993931ff0f39fae8a/profile-terminal.svg" />
+<img width="840" alt="Horizontal scanline portrait of Seoyoung Lee with her AI stack, featured projects, research, contact information, hobbies, and current interests" src="https://raw.githubusercontent.com/b1ueseoyoung/b1ueseoyoung/bab7d519ebddd451e3d8df8360e71485dc7935ba/profile-terminal.svg" />
 
 <p>
   <a href="https://github.com/BookEatingBoogie/main">꿈도깨비</a> ·
