@@ -72,14 +72,15 @@
 <text x="367.00" y="437.00" fill="#f7be89" font-size="13.5" textLength="45.00" lengthAdjust="spacingAndGlyphs">GitHub</text>
 <text x="419.50" y="437.00" fill="#526177" font-size="13.5" textLength="217.50" lengthAdjust="spacingAndGlyphs">.............................</text>
 <text x="817.00" y="437.00" fill="#b4cff3" font-size="13.5" text-anchor="end" textLength="172.50" lengthAdjust="spacingAndGlyphs">github.com/b1ueseoyoung</text>
-<text x="367" y="469" fill="#dbe7f9" font-size="13" font-weight="700">Personal</text>
-<path d="M438 465H817" stroke="#526177"/>
-<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13.5">
-<text x="367" y="491" fill="#f7be89" textLength="28.00" lengthAdjust="spacingAndGlyphs">취미</text>
-<path d="M405 489H425" stroke="#526177" stroke-width="1.3" stroke-dasharray="1.5 5"/>
-<text x="817" y="491" fill="#b4cff3" text-anchor="end" textLength="382.00" lengthAdjust="spacingAndGlyphs">게임, 야구 경기 보기, 맛있는 베이글과 햄버거 먹으러 다니기</text>
-<text x="367" y="511" fill="#f7be89" textLength="75.00" lengthAdjust="spacingAndGlyphs">요즘 관심사</text>
-<path d="M452 509H683" stroke="#526177" stroke-width="1.3" stroke-dasharray="1.5 5"/>
-<text x="817" y="511" fill="#b4cff3" text-anchor="end" textLength="124.00" lengthAdjust="spacingAndGlyphs">로컬 LLM, 온톨로지</text>
+<text x="367" y="462" fill="#dbe7f9" font-size="13" font-weight="700">Personal</text>
+<path d="M438 458H817" stroke="#526177"/>
+<g font-size="13.5">
+<text x="367" y="482" fill="#f7be89" textLength="52.50" lengthAdjust="spacingAndGlyphs">Hobbies</text>
+<path d="M430 480H612" stroke="#526177" stroke-width="1.3" stroke-dasharray="1.5 5"/>
+<text x="817" y="482" fill="#b4cff3" text-anchor="end" textLength="195.00" lengthAdjust="spacingAndGlyphs">Gaming / Watching baseball</text>
+<text x="817" y="498" fill="#b4cff3" text-anchor="end" textLength="255.00" lengthAdjust="spacingAndGlyphs">Finding great bagel &amp; burger spots</text>
+<text x="367" y="514" fill="#f7be89" textLength="127.50" lengthAdjust="spacingAndGlyphs">Current interests</text>
+<path d="M504 512H634" stroke="#526177" stroke-width="1.3" stroke-dasharray="1.5 5"/>
+<text x="817" y="514" fill="#b4cff3" text-anchor="end" textLength="172.50" lengthAdjust="spacingAndGlyphs">Local LLMs / Ontologies</text>
 </g>
 </g></svg>
