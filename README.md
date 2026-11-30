@@ -1,7 +1,7 @@
 <!--타이틀 부분-->
 <div align="center">
 
-<img width="760" height="408" alt="Image" src="https://github.com/user-attachments/assets/1d940632-dfc6-4813-aa60-fdb2c2c1f583" />
+<img width="840" alt="ASCII portrait of Seoyoung Lee alongside her AI engineering stack and research highlights" src="./profile-terminal.svg" />
 <!--  <img width=600 src="https://github.com/user-attachments/assets/263e7fb0-dab0-4893-8886-969666dbd909" /> -->
 <h3>AI Engineer</h3>
 
