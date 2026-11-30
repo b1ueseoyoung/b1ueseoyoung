@@ -1,7 +1,7 @@
 <!--타이틀 부분-->
 <div align="center">
 
-<img width="840" alt="Horizontal scanline portrait of Seoyoung Lee with her AI stack, featured projects, research, and contact information" src="https://raw.githubusercontent.com/b1ueseoyoung/b1ueseoyoung/35e68a1483b146ed51900b57715429302cf020bf/profile-terminal.svg" />
+<img width="840" alt="Horizontal scanline portrait of Seoyoung Lee with her AI stack, featured projects, research, contact information, hobbies, and current interests" src="https://raw.githubusercontent.com/b1ueseoyoung/b1ueseoyoung/3ce46af5b9d912b7bab4174993931ff0f39fae8a/profile-terminal.svg" />
 
 <p>
   <a href="https://github.com/BookEatingBoogie/main">꿈도깨비</a> ·
@@ -15,11 +15,6 @@
 > "이걸 쓰는 사람은 어떤 경험을 하게 될까?"<br>
 > AI를 단순히 기능으로 붙이는 것이 아니라, 사용자의 맥락 속에서 자연스럽고 의미 있는 경험이 되도록 설계합니다.<br>
 > 구조를 그리고, 연구로 검증하고, 시스템으로 만드는 AI 엔지니어 이서영입니다.
-
-<p>
-  <strong>취미</strong> · 게임, 야구 경기 보기, 맛있는 베이글과 햄버거 먹으러 다니기<br />
-  <strong>요즘 관심사</strong> · 로컬 LLM, 온톨로지
-</p>
 
 </div>
 
