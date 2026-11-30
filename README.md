@@ -1,7 +1,7 @@
 <!--타이틀 부분-->
 <div align="center">
 
-<img width="840" alt="ASCII portrait of Seoyoung Lee with her AI stack, featured projects, research, and contact information" src="./profile-terminal.svg?v=4" />
+<img width="840" alt="ASCII scanline portrait of Seoyoung Lee with her AI stack, featured projects, research, and contact information" src="./profile-terminal.svg?v=5" />
 
 <p>
   <a href="https://github.com/BookEatingBoogie/main">꿈도깨비</a> ·
