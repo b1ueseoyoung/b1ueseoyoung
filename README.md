@@ -1,14 +1,7 @@
 <!--타이틀 부분-->
 <div align="center">
 
-<img width="840" alt="Horizontal scanline portrait of Seoyoung Lee with her AI stack, featured projects, research, contact information, hobbies, and current interests" src="https://raw.githubusercontent.com/b1ueseoyoung/b1ueseoyoung/bab7d519ebddd451e3d8df8360e71485dc7935ba/profile-terminal.svg" />
-
-<p>
-  <a href="https://github.com/BookEatingBoogie/main">꿈도깨비</a> ·
-  <a href="https://github.com/AIVLE-SELLoN/AI">SELLON</a> ·
-  <a href="https://github.com/b1ueseoyoung/DBProject">DBProject</a> ·
-  <a href="mailto:moosim1120@gmail.com">Email</a>
-</p>
+<img width="760" height="408" alt="Image" src="https://github.com/user-attachments/assets/1d940632-dfc6-4813-aa60-fdb2c2c1f583" />
 <!--  <img width=600 src="https://github.com/user-attachments/assets/263e7fb0-dab0-4893-8886-969666dbd909" /> -->
 <h3>AI Engineer</h3>
 
