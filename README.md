@@ -1,7 +1,7 @@
 <!--타이틀 부분-->
 <div align="center">
 
-<img width="760" height="408" alt="Young’s GitHub animated header" src="./profile-header.gif" />
+<img width="700" height="376" alt="Young’s GitHub animated header" src="./profile-header.gif" />
 <!--  <img width=600 src="https://github.com/user-attachments/assets/263e7fb0-dab0-4893-8886-969666dbd909" /> -->
 <h3>AI Engineer</h3>
 
